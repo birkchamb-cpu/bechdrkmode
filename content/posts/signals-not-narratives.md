@@ -6,7 +6,7 @@ date: "2026-03-08"
 author: "YC Bench Team"
 ---
 
-Every YC batch produces the same pattern.
+Every YC batch produces a similar pattern.
 
 First comes the speculation: Twitter threads predicting the winners, blog posts naming the “most interesting companies,” investors publishing lists of favorites.
 
